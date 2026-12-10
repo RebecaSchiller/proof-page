@@ -6,7 +6,7 @@ Built by [Plain Speaking Communications](https://plainspeakingcomms.com/psc-tool
 
 ## Use it
 
-Open `index.html` in a web browser. Fill in the form, click **Make my Proof Page**, then print, save as PDF or copy the text.
+Open `app.html` in a web browser (`index.html` is the landing page). Fill in the form, click **Make my Proof Page**, then print, save as PDF or copy the text.
 
 No account or API key is needed. There are no AI calls. What you type is saved only in your browser. The page loads its font from Google Fonts.
 
