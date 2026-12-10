@@ -24,5 +24,6 @@ No account or API key is needed. There are no AI calls. What you type is saved o
 
 - Goals where a higher number is better only. It does not handle goals such as lowering unsubscribes.
 - US dollars only.
-- No analytics connections. You enter the numbers.
+- No live analytics connections. You can type numbers or import them from a CSV export (GA4, email or social media). Files are read in the browser.
+- Import reads the first table in a file, up to 2 MB, with US-style numbers.
 - You set the cutoff for the "small total" note. It starts at 30, and 0 turns it off. It is a rule of thumb, not a statistical test.
